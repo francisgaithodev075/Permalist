@@ -1,0 +1,12 @@
+# Private environment variables
+.env
+.env.*
+
+# Allow the example environment file
+!.env.example
+
+# Node dependencies
+node_modules/
+
+# Debug logs
+npm-debug.log*
